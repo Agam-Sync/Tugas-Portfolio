@@ -1,0 +1,151 @@
+/* ===== Reset & dasar ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #000;
+  background: linear-gradient(to bottom right, #f7dde2, #d7ebff) fixed;
+}
+
+/* ===== Header & navigasi ===== */
+header {
+  background-color: #d9e8fb;
+  text-align: center;
+  padding: 24px 12px 8px;
+}
+
+header h1 { margin: 0; }
+
+nav {
+  background-color: #d9e8fb;
+  text-align: center;
+  padding: 12px 0 24px;
+}
+
+nav a {
+  display: inline-block;
+  margin: 6px 10px;
+  padding: 10px 14px;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  background-color: rgba(220, 219, 216, 0.92);
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav a:hover,
+nav a:focus-visible { text-decoration: underline; }
+
+nav a[aria-current="page"] { background-color: #2263a8; color: #fff; }
+
+/* ===== Konten ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+main h2 { color: #2263a8; }
+
+h3 {
+  background-color: #d9e8fb;
+  color: #1e3f6e;
+  font-size: 18px;
+  text-align: center;
+  padding: 11px 0;
+  margin: 0 0 15px;
+}
+
+ul { text-align: left; padding-left: 40px; }
+
+hr { border: none; border-top: 1px solid #999; margin: 20px 0; }
+
+.container {
+  background-color: #fff;
+  border: 1px solid #d9e4f5;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.container p { line-height: 1.6; }
+
+/* ===== Profil pembicara ===== */
+.foto {
+  display: block;
+  width: 190px;
+  height: 190px;
+  margin: 0 auto 25px;
+  border: 5px solid #2263a8;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.jurusan { color: #777; }
+
+/* ===== Tabel jadwal ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+caption { font-weight: bold; margin-bottom: 10px; }
+
+th, td {
+  border: 1px solid #999;
+  padding: 10px;
+  text-align: center;
+}
+
+th { background-color: azure; }
+
+/* ===== Dokumentasi ===== */
+.galeri { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 16px; }
+.galeri img, video { max-width: 100%; height: auto; }
+
+/* ===== Form ===== */
+form { display: grid; gap: 14px; max-width: 480px; }
+
+fieldset { border: 1px solid #999; }
+
+label { display: block; font-weight: bold; margin-bottom: 4px; }
+
+input[type="text"], input[type="number"], input[type="email"],
+input[type="date"], select, textarea {
+  width: 100%;
+  padding: 8px;
+  font: inherit;
+}
+
+fieldset label { display: inline; font-weight: normal; margin-right: 12px; }
+
+button {
+  padding: 10px 20px;
+  font: inherit;
+  font-weight: bold;
+  color: #fff;
+  background-color: #2263a8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover { background-color: #1e3f6e; }
+
+/* ===== Footer ===== */
+footer {
+  background-color: #2263a8;
+  color: #fff;
+  text-align: center;
+  padding: 25px 0;
+}
+
+footer p { margin: 0; }
+
+@media (max-width: 600px) {
+  main { padding: 20px 12px; }
+  .container { padding: 25px 15px; }
+}

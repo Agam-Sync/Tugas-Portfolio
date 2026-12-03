@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Agam Ghafur Musyafa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top bg-body-tertiary shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Agam<span class="text-primary">.dev</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item">
+            <button id="tombolTema" class="btn btn-outline-primary btn-sm" type="button">🌙 Dark</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ===== Home ===== -->
+    <section id="home" class="hero d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+            <p class="text-primary fw-semibold mb-2">Halo, saya</p>
+            <h1 class="display-4 fw-bold">Agam Ghafur Musyafa</h1>
+            <p class="lead text-body-secondary">Mahasiswa Sistem Informasi yang tertarik pada teknologi informasi, desain website, dan pengembangan aplikasi berbasis web.</p>
+            <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+              <a href="#projects" class="btn btn-primary btn-lg">Lihat Proyek</a>
+              <a href="#contact" class="btn btn-outline-primary btn-lg">Hubungi Saya</a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <img src="profil.jpeg" alt="Foto profil Agam Ghafur Musyafa" class="foto-profil">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="py-section">
+      <div class="container">
+        <h2 class="judul-section">Tentang Saya</h2>
+        <div class="row g-4">
+          <div class="col-md-7">
+            <p>Saya adalah mahasiswa Program Studi Sistem Informasi yang sedang mendalami pemrograman web. Saya senang membuat tampilan website yang rapi, responsif, dan mudah digunakan.</p>
+            <p>Saat ini saya belajar HTML, CSS, JavaScript, dan framework Bootstrap melalui tugas-tugas perkuliahan.</p>
+          </div>
+          <div class="col-md-5">
+            <ul class="list-group">
+              <li class="list-group-item"><strong>Nama:</strong> Agam Ghafur Musyafa</li>
+              <li class="list-group-item"><strong>NIM:</strong> 241091700494</li>
+              <li class="list-group-item"><strong>Program Studi:</strong> Sistem Informasi</li>
+              <li class="list-group-item"><strong>Semester:</strong> 5</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="py-section bg-body-tertiary">
+      <div class="container">
+        <h2 class="judul-section">Skills</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <label class="d-flex justify-content-between"><span>HTML</span><span>85%</span></label>
+            <div class="progress mb-3"><div class="progress-bar" data-nilai="85"></div></div>
+
+            <label class="d-flex justify-content-between"><span>CSS</span><span>75%</span></label>
+            <div class="progress mb-3"><div class="progress-bar" data-nilai="75"></div></div>
+
+            <label class="d-flex justify-content-between"><span>JavaScript</span><span>65%</span></label>
+            <div class="progress mb-3"><div class="progress-bar" data-nilai="65"></div></div>
+          </div>
+          <div class="col-md-6">
+            <label class="d-flex justify-content-between"><span>Bootstrap</span><span>70%</span></label>
+            <div class="progress mb-3"><div class="progress-bar" data-nilai="70"></div></div>
+
+            <label class="d-flex justify-content-between"><span>Git &amp; GitHub</span><span>60%</span></label>
+            <div class="progress mb-3"><div class="progress-bar" data-nilai="60"></div></div>
+
+            <label class="d-flex justify-content-between"><span>Desain Web</span><span>70%</span></label>
+            <div class="progress mb-3"><div class="progress-bar" data-nilai="70"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="py-section">
+      <div class="container">
+        <h2 class="judul-section">Projects</h2>
+
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" id="filterProyek">
+          <button type="button" class="btn btn-primary btn-sm" data-filter="semua">Semua</button>
+          <button type="button" class="btn btn-outline-primary btn-sm" data-filter="html">HTML</button>
+          <button type="button" class="btn btn-outline-primary btn-sm" data-filter="css">CSS</button>
+          <button type="button" class="btn btn-outline-primary btn-sm" data-filter="javascript">JavaScript</button>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 1</small>
+                </div>
+                <h5 class="card-title">Pengenalan HTML</h5>
+                <p class="card-text">Halaman HTML pertama: judul, paragraf, dan link unduh materi.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/pertemuan1.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 2</small>
+                </div>
+                <h5 class="card-title">Elemen Dasar HTML</h5>
+                <p class="card-text">Latihan heading, teks, gambar, link, list, tabel, dan formulir.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p2_ppt.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 2</small>
+                </div>
+                <h5 class="card-title">Struktur Halaman Web</h5>
+                <p class="card-text">Struktur semantik: header, nav, main, article, aside, dan footer.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/Pertemuan2.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">Pertemuan 3</small>
+                </div>
+                <h5 class="card-title">Pengaturan Teks &amp; CSS Dasar</h5>
+                <p class="card-text">Format teks, CSS internal dan inline, perataan teks, list, dan tabel.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p3_ppt.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 3</small>
+                </div>
+                <h5 class="card-title">Portal Mahasiswa</h5>
+                <p class="card-text">Halaman profil, data akademik (tabel), kegiatan, dan form kontak.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/Pertemuan3.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 4</small>
+                </div>
+                <h5 class="card-title">List pada HTML</h5>
+                <p class="card-text">Daftar terurut, tidak terurut, dan description list (dl, dt, dd).</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/pertemuan4.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 5</small>
+                </div>
+                <h5 class="card-title">Link pada HTML</h5>
+                <p class="card-text">Link eksternal, internal, email, dan download.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/link.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 6</small>
+                </div>
+                <h5 class="card-title">Foto dan Video</h5>
+                <p class="card-text">Menampilkan gambar, video lokal, dan video YouTube di halaman web.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/pertemuan6.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 6</small>
+                </div>
+                <h5 class="card-title">Foto, Link, dan Video</h5>
+                <p class="card-text">Mengatur ukuran foto, foto sebagai link, video, dan embed YouTube.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/pertemuan6_v2.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 7</small>
+                </div>
+                <h5 class="card-title">Table pada HTML</h5>
+                <p class="card-text">Tabel data siswa dengan tag table, tr, th, dan td.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/pertemuan7.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">Pertemuan 7</small>
+                </div>
+                <h5 class="card-title">Latihan Table</h5>
+                <p class="card-text">Tabel data mahasiswa dengan caption, border-collapse, dan styling CSS.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/latihan_table.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <small class="text-body-secondary">Pertemuan 8</small>
+                </div>
+                <h5 class="card-title">Form Registrasi</h5>
+                <p class="card-text">Form dengan input teks, radio, checkbox, tanggal, dropdown, dan textarea.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/pertemuan8.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">Pertemuan 8</small>
+                </div>
+                <h5 class="card-title">Website Pendaftaran Mahasiswa</h5>
+                <p class="card-text">Website beranda, profile, dan form pendaftaran dengan CSS terpisah.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/pendaftaran/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">Pertemuan 9</small>
+                </div>
+                <h5 class="card-title">Belajar CSS Dasar</h5>
+                <p class="card-text">Styling paragraf, list, tabel, dan tombol dengan kartu, bayangan, dan hover.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/belajar_css.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">Pertemuan 9</small>
+                </div>
+                <h5 class="card-title">Latihan CSS</h5>
+                <p class="card-text">Halaman profil dengan CSS eksternal: header, navigasi, foto bulat, dan footer.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/latihan_css/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">Pertemuan 10</small>
+                </div>
+                <h5 class="card-title">Semantic HTML (Materi PPT)</h5>
+                <p class="card-text">Tag semantic header, nav, main, section, article, aside, dan footer.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/semantic/ppt.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">Pertemuan 10</small>
+                </div>
+                <h5 class="card-title">Semantic HTML (Materi YouTube)</h5>
+                <p class="card-text">Website pembelajaran dengan layout dua kolom memakai tag semantic dan flexbox.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/semantic/simantic.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">Pertemuan 11</small>
+                </div>
+                <h5 class="card-title">Toko Parabot 24/7</h5>
+                <p class="card-text">Website toko perabot multi-halaman: beranda, produk, dan kontak dengan grid produk, kategori, dan testimoni.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/toko/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">Pertemuan 11</small>
+                </div>
+                <h5 class="card-title">Banner Toko Online</h5>
+                <p class="card-text">Latihan awal toko online: header, navbar, dan banner dengan tombol.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/toko_online/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="javascript">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-warning">JavaScript</span>
+                  <small class="text-body-secondary">Pertemuan 12</small>
+                </div>
+                <h5 class="card-title">Simulasi Belanja</h5>
+                <p class="card-text">Menghitung diskon dan total bayar berdasarkan total belanja memakai percabangan if...else.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p12_belanja/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="javascript">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-warning">JavaScript</span>
+                  <small class="text-body-secondary">Pertemuan 13</small>
+                </div>
+                <h5 class="card-title">Pengenalan JavaScript</h5>
+                <p class="card-text">Variabel, tipe data, if dan switch, template literal, perulangan, dan array dengan alert serta console.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p13_pengenalan/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="javascript">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-warning">JavaScript</span>
+                  <small class="text-body-secondary">Pertemuan 13</small>
+                </div>
+                <h5 class="card-title">Form Nilai Mahasiswa</h5>
+                <p class="card-text">Form nama dan nilai yang menampilkan grade serta keterangan lulus.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p13_form_nilai/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="javascript">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-warning">JavaScript</span>
+                  <small class="text-body-secondary">Pertemuan 14</small>
+                </div>
+                <h5 class="card-title">Function dan Object</h5>
+                <p class="card-text">Function, objek, method, objek Math dan Date, serta studi kasus e-commerce.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p14_fungsi_objek/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="javascript">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-warning">JavaScript</span>
+                  <small class="text-body-secondary">Pertemuan 15</small>
+                </div>
+                <h5 class="card-title">Percabangan JavaScript</h5>
+                <p class="card-text">Login, diskon belanja, dan grade nilai memakai if...else, operator ternary, dan switch.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p15_percabangan/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="javascript">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-warning">JavaScript</span>
+                  <small class="text-body-secondary">Pertemuan 16</small>
+                </div>
+                <h5 class="card-title">Latihan Perulangan</h5>
+                <p class="card-text">Simulasi tabungan dan daftar belanja dengan for, while, do while, for of, dan for in.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p16_perulangan/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="javascript">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-dark">DOM</span>
+                  <small class="text-body-secondary">Pertemuan 17</small>
+                </div>
+                <h5 class="card-title">DOM Selection</h5>
+                <p class="card-text">Memilih dan mengubah elemen dengan getElementById, className, dan querySelector.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p17_dom/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="javascript">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-dark">DOM</span>
+                  <small class="text-body-secondary">Pertemuan 17</small>
+                </div>
+                <h5 class="card-title">Website Tema Dark Mode</h5>
+                <p class="card-text">Tombol pergantian tema terang dan gelap memakai classList.toggle().</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p17_tema/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="javascript">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-dark">DOM</span>
+                  <small class="text-body-secondary">Pertemuan 18</small>
+                </div>
+                <h5 class="card-title">Tombol Menghindar</h5>
+                <p class="card-text">Tombol yang berpindah posisi acak saat kursor mendekat, memakai event mouseover dan Math.random().</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/p18_button_menghindar/index.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 proyek" data-kategori="html css">
+            <div class="card h-100 card-proyek">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge text-bg-info">HTML &amp; CSS</span>
+                  <small class="text-body-secondary">UTS</small>
+                </div>
+                <h5 class="card-title">Website Seminar</h5>
+                <p class="card-text">Website multi-halaman: beranda, pembicara, jadwal, dokumentasi, dan registrasi.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0"><a href="proyek/uts_seminar/home.html" class="btn btn-sm btn-outline-primary">Lihat Proyek</a></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="py-section bg-body-tertiary">
+      <div class="container">
+        <h2 class="judul-section">Contact</h2>
+        <div class="row g-4">
+          <div class="col-md-5">
+            <p>Tertarik bekerja sama atau ingin bertanya? Silakan kirim pesan.</p>
+            <p class="mb-1"><strong>Email:</strong> agamghafur391@gmail.com</p>
+            <p class="mb-1"><strong>Instagram:</strong> @ql.gamm</p>
+            <p><strong>GitHub:</strong> github.com/Agam-Sync</p>
+          </div>
+          <div class="col-md-7">
+            <form id="formKontak" novalidate>
+              <div class="mb-3">
+                <label for="nama" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="nama" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+              </div>
+              <div class="mb-3">
+                <label for="pesan" class="form-label">Pesan</label>
+                <textarea class="form-control" id="pesan" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+              <div id="notif" class="mt-3"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="text-center py-4 bg-primary text-white">
+    <p class="mb-0">&copy; <span id="tahun">2026</span> Agam Ghafur Musyafa. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

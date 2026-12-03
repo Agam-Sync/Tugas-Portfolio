@@ -1,0 +1,59 @@
+/* Halaman */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: rgba(179, 239, 219, 0.779);
+}
+
+/* Header */
+header {
+    background-color: rgb(153, 145, 136);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Menu */
+nav {
+    background-color: azure;
+    text-align: center;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 15px;
+}
+
+main {
+    margin: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+}
+
+/* Form */
+input, select {
+    padding: 8px;
+    margin-top: 10px;
+}
+
+/* Button */
+button {
+    padding: 8px;
+    background-color: wheat;
+    color: white;
+}
+
+footer {
+    background-color: darkgray;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

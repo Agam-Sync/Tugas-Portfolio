@@ -1,0 +1,68 @@
+html { scroll-behavior: smooth; }
+
+/* Section anchor agar tidak tertutup navbar */
+section { scroll-margin-top: 70px; }
+
+.py-section { padding: 80px 0; }
+
+/* ===== Hero ===== */
+.hero {
+  min-height: 100vh;
+  padding-top: 80px;
+  background: linear-gradient(135deg, #f7dde2, #d7ebff);
+}
+
+[data-bs-theme="dark"] .hero {
+  background: linear-gradient(135deg, #1b1f2a, #0f2a44);
+}
+
+.foto-profil {
+  width: 280px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 6px solid #0d6efd;
+  border-radius: 50%;
+  box-shadow: 0 10px 30px rgba(13, 110, 253, 0.35);
+}
+
+/* ===== Judul section ===== */
+.judul-section {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.judul-section::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 10px auto 0;
+  background-color: #0d6efd;
+  border-radius: 2px;
+}
+
+/* ===== Skills ===== */
+.progress { height: 12px; }
+
+.progress-bar {
+  width: 0;                     /* dianimasikan lewat JavaScript */
+  transition: width 1s ease;
+}
+
+/* ===== Kartu proyek ===== */
+.card-proyek {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-proyek:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(13, 110, 253, 0.25);
+}
+
+/* ===== Responsif ===== */
+@media (max-width: 576px) {
+  .py-section { padding: 60px 0; }
+  .foto-profil { width: 200px; }
+}

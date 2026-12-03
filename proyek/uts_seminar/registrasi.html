@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrasi - Seminar Teknologi Informasi 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p><a href="../../index.html#projects">&larr; Kembali ke Portofolio</a></p>
+  <header>
+    <h1>Pendaftaran Seminar</h1>
+  </header>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="pembicara.html">Pembicara</a>
+    <a href="jadwal.html">Jadwal</a>
+    <a href="dokumentasi.html">Dokumentasi</a>
+    <a href="registrasi.html" aria-current="page">Registrasi</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Form Pendaftaran</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama" required>
+        </div>
+
+        <div>
+          <label for="nim">NIM</label>
+          <input type="number" id="nim" name="nim" placeholder="Masukkan NIM" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Masukkan email" required>
+        </div>
+
+        <div>
+          <label for="tanggal">Tanggal</label>
+          <input type="date" id="tanggal" name="tanggal" required>
+        </div>
+
+        <fieldset>
+          <legend>Jenis Kelamin</legend>
+          <label><input type="radio" name="jk" value="perempuan" required> Perempuan</label>
+          <label><input type="radio" name="jk" value="laki-laki"> Laki-Laki</label>
+        </fieldset>
+
+        <div>
+          <label for="sesi">Sesi</label>
+          <select id="sesi" name="sesi">
+            <option value="pagi">Pagi</option>
+            <option value="siang">Siang</option>
+            <option value="malam">Malam</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="status">Status Peserta</label>
+          <select id="status" name="status">
+            <option value="mahasiswa">Mahasiswa</option>
+            <option value="pelajar">Pelajar</option>
+            <option value="pekerja">Pekerja</option>
+            <option value="lainnya">Lainnya</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="pertanyaan">Pertanyaan</label>
+          <textarea id="pertanyaan" name="pertanyaan" rows="4"></textarea>
+        </div>
+
+        <button type="submit">Daftar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Seminar Teknologi Informasi. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

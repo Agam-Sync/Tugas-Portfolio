@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Button Menghindar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <p><a href="../../index.html#projects">&larr; Kembali ke Portofolio</a></p>
+
+    <h2>Klik Tombol</h2>
+
+    <button id="btnYa">Meh Sini</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special For You ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ffe0ec, #ffc2d8);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 10px 35px #e88aa8;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    color: #e84378;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #777;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#btnYa {
+    background: #ff4f91;
+    color: white;
+}
+
+#btnTidak {
+    background: #999;
+    color: white;
+    position: absolute;
+}
+
+/* Bagian kejutan */
+#kejutan {
+    display: none;
+    animation: muncul 1.5s ease;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.gallery img {
+    width: 145px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px #ddd;
+    transition: 0.5s;
+    animation: fotoMasuk 1.5s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.1) rotate(3deg);
+}
+
+@keyframes fotoMasuk {
+    from {
+        opacity: 0;
+        transform: scale(0.5) rotate(-10deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+.pesan {
+    background: #fff0f5;
+    padding: 20px;
+    border-radius: 15px;
+    color: #d6336c;
+    line-height: 1.8;
+    min-height: 100px;
+}
+
+/* Animasi hati */
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    animation: terbang 5s linear forwards;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes terbang {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+#kejutan h2 {
+    color: #ff4f91;
+    margin-bottom: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div id="pertanyaan">
+        <h1>Hai, Kamu! ❤️</h1>
+
+        <p>
+            Ada sesuatu yang ingin aku tanyakan...
+            <br>
+            Apakah kamu bersedia menjadi seseorang
+            yang spesial hari ini?
+        </p>
+
+        <button id="btnYa" onclick="bukaKejutan()">
+            Ya ❤️
+        </button>
+
+        <button id="btnTidak">
+            Tidak 🙈
+        </button>
+    </div>
+
+    <div id="kejutan">
+
+        <h1>Yeayyyy! ❤️</h1>
+
+        <h2>Special For You 🌷</h2>
+
+        <div class="gallery">
+
+            <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400"
+            alt="Bunga romantis">
+
+            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400"
+            alt="Momen romantis">
+
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=400"
+            alt="Kebersamaan">
+
+        </div>
+
+        <div class="pesan">
+            <h2>Untuk Kamu ❤️</h2>
+            <p id="teks"></p>
+        </div>
+
+        <h1 style="margin-top: 20px;">
+            I Like You! 💗
+        </h1>
+
+        <p>
+            Jangan lupa tersenyum hari ini.
+            Karena senyummu adalah salah satu
+            hal terindah yang bisa aku lihat. 🌹
+        </p>
+
+        <button onclick="ulang()"
+        style="background:#ff4f91;color:white;">
+            Lihat Lagi ❤️
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+// Tombol tidak menghindar
+const tombolTidak = document.getElementById("btnTidak");
+
+tombolTidak.addEventListener("mouseover", function() {
+
+    let x = Math.random() * (window.innerWidth - 120);
+    let y = Math.random() * (window.innerHeight - 60);
+
+    tombolTidak.style.left = x + "px";
+    tombolTidak.style.top = y + "px";
+
+});
+
+// Ketika tombol Ya diklik
+function bukaKejutan() {
+
+    document.getElementById("pertanyaan").style.display = "none";
+
+    document.getElementById("kejutan").style.display = "block";
+
+    // Menampilkan animasi hati
+    setInterval(buatHati, 300);
+
+    // Efek mengetik pesan
+    const pesan =
+    "Aku cuma ingin bilang, terima kasih sudah hadir. Mungkin aku tidak selalu pandai mengungkapkan perasaan, tetapi ada banyak hal kecil tentangmu yang membuat hariku menjadi lebih indah. Semoga hari-harimu selalu dipenuhi kebahagiaan. Jangan pernah merasa tidak berharga, karena kamu istimewa dengan caramu sendiri. ❤️";
+
+    let i = 0;
+
+    function mengetik() {
+
+        if (i < pesan.length) {
+
+            document.getElementById("teks").innerHTML += pesan.charAt(i);
+
+            i++;
+
+            setTimeout(mengetik, 45);
+
+        }
+
+    }
+
+    mengetik();
+}
+
+// Membuat hati terbang
+function buatHati() {
+
+    const hati = document.createElement("div");
+
+    hati.className = "heart";
+
+    const emoji = ["❤️", "💗", "💕", "💖", "🌸"];
+
+    hati.innerHTML = emoji[
+        Math.floor(Math.random() * emoji.length)
+    ];
+
+    hati.style.left = Math.random() * 100 + "vw";
+
+    hati.style.animationDuration =
+        (Math.random() * 3 + 3) + "s";
+
+    document.body.appendChild(hati);
+
+    setTimeout(() => {
+        hati.remove();
+    }, 6000);
+
+}
+
+// Mengulang halaman
+function ulang() {
+
+    location.reload();
+
+}
+
+</script>
+
+</body>
+</html> -->

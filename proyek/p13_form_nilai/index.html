@@ -1,0 +1,102 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 13</title>
+     <script>
+        function tampilkanNilai() {
+            const nama = document.getElementById("nama").value.trim();
+            const nilai = parseFloat(document.getElementById("nilai").value);
+            const hasil = document.getElementById("hasil");
+ 
+            // Validasi input
+            if (nama === "" || isNaN(nilai)) {
+                alert("Nama dan nilai harus diisi!");
+                return;
+            }
+            if (nilai < 0 || nilai > 100) {
+                alert("Nilai harus antara 0 sampai 100!");
+                return;
+            }
+ 
+            // Tentukan grade
+            let grade;
+            if (nilai >= 85) grade = "A";
+            else if (nilai >= 70) grade = "B";
+            else if (nilai >= 60) grade = "C";
+            else if (nilai >= 50) grade = "D";
+            else grade = "E";
+ 
+            const keterangan = nilai >= 60 ? "Lulus" : "Tidak Lulus";
+ 
+            // Tampilkan ke textarea
+            hasil.value =
+                "Nama       : " + nama + "\n" +
+                "Nilai      : " + nilai + "\n" +
+                "Grade      : " + grade + "\n" +
+                "Keterangan : " + keterangan;
+        }
+    </script>
+    <style>
+        .container {
+    text-align: center;
+}
+
+table {
+    margin: 0 auto;
+    text-align: left;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 3px solid #2263a8;            /* border berwarna */
+    border-radius: 12px;                  /* sudut membulat */
+    box-shadow: 0 6px 18px rgba(34, 99, 168, 0.35);  /* bayangan berwarna */
+}
+
+td {
+    padding: 8px 10px;
+}
+
+input, textarea {
+    padding: 6px;
+    border: 1px solid #2263a8;
+    border-radius: 6px;
+}
+
+button {
+    padding: 8px 18px;
+    margin-left: 80px;
+    color: #fff;
+    background-color: #2263a8;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+    <p><a href="../../index.html#projects">&larr; Kembali ke Portofolio</a></p>
+    <h1>Pertemuan 13</h1>
+    <main>
+        <section class="container">
+            <table>
+                <tr>
+                    <td><label for="nama">Nama Mahasiswa</label></td>
+                    <td><input type="text" id="nama" placeholder="Masukkan Nama" required></td>
+                </tr>
+                <tr>
+                    <td><label for="nilai">Nilai</label></td>
+                    <td><input type="text" id="nilai" placeholder="Masukkan Nilai (0-100)" min="0" max="100" required></td>
+                </tr>
+                <tr>
+                    <td><label for="hasil">Hasil Nilai</label></td>
+                    <td><textarea id="hasil" rows="4" readonly></textarea></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><button type="button" onclick="tampilkanNilai()">Tampilkan</button></td>
+                </tr>
+            </table>
+        </section>
+    </main>
+</body>
+</html>

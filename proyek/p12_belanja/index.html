@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Perhitungan Belanja</title>
+    <link rel="stylesheet" href="mentari.css">
+</head>
+<body>
+    <a href="../../index.html#projects" style="position:fixed;top:10px;left:14px;font-family:Arial,sans-serif;font-size:14px">&larr; Kembali ke Portofolio</a>
+    <div class="card">
+        <div class="card-header">
+            <h1>SIMULASI PERHITUNGAN BELANJA</h1>
+            <p>Hitung total bayar beserta diskonnya</p>
+        </div>
+
+        <div class="card-body">
+            <div class="field">
+                <label for="nama">Nama Pembeli</label>
+                <input type="text" id="nama" placeholder="Masukkan nama">
+            </div>
+
+            <div class="field">
+                <label for="total">Total Belanja (Rp)</label>
+                <input type="number" id="total" min="0" placeholder="Contoh: 1500000">
+            </div>
+
+            <button type="button" onclick="hitungTotal()">Hitung Total</button>
+
+            <div id="hasil"></div>
+        </div>
+    </div>
+
+    <script src="mentari.js"></script>
+</body>
+</html>
